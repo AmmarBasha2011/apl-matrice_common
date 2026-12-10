@@ -3,7 +3,7 @@
  "package": "matrice_common",
  "version": "1.0.0",
  "title": "مكتبة matrice_common للغة APL",
- "description": "مكتبة matrice_common للغة APL. كلمات عربية للغة APL تلف حزمة matrice_common.",
+ "description": "أدوات خادم مشتركة لخدمات Matrice بأسماء عربية: فحص الاعتماديات وإدارة التحذيرات.",
  "entry": "matrice_common_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
